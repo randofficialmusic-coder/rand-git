@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and Navigation -->
+  <header>
+    <h1>Rand Dilman</h1>
+    <p>IT Student | Web Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- About Me Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-box">
+       
+        <p>Hello! My name is Rand Dilman. I am a student studying Information Technology. I like computers and making websites. I am learning HTML, CSS and JavaScript. I hope to get a good job after I finish my studies.</p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Degree</th>
+            <th>School</th>
+            <th>Year</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor of IT</td>
+            <td>Qaiwan International Universiy</td>
+            <td>2022 - 2026</td>
+            <td>Good</td>
+          </tr>
+          <tr>
+            <td>High School</td>
+            <td>Sulaimanyah High School</td>
+            <td>2019 - 2022</td>
+            <td>Very Good</td>
+          </tr>
+          <tr>
+            <td>Middle School</td>
+            <td>Jamal haji School</td>
+            <td>2016 - 2019</td>
+            <td>Good</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">Microsoft Word</div>
+        <div class="skill-card">Microsoft Excel</div>
+        <div class="skill-card">Problem Solving</div>
+        <div class="skill-card">Teamwork</div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Calculator App</h3>
+          <p>A simple calculator made with HTML CSS and JavaScript. It can do add subtract multiply and divide.</p>
+        </div>
+        <div class="project-card">
+          <h3>To Do List</h3>
+          <p>A to do list website where you can add and delete tasks. I made it using JavaScript.</p>
+        </div>
+        <div class="project-card">
+          <h3>Weather Page</h3>
+          <p>A simple page that shows weather information. I used HTML and CSS to make it look nice.</p>
+        </div>
+        <div class="project-card">
+          <h3>Quiz Game</h3>
+          <p>A quiz game with 10 questions about IT. Made with HTML CSS and JavaScript.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Job Title</th>
+            <th>Company</th>
+            <th>Year</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>IT Intern</td>
+            <td>TechSoft Company</td>
+            <td>Summer 2024</td>
+            <td>I helped fix computers and install software</td>
+          </tr>
+          <tr>
+            <td>Volunteer</td>
+            <td>Community Center</td>
+            <td>2023</td>
+            <td>I taught old people how to use computers</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-box">
+        <p>Email: <a href="boaplic123456789@gmail.com">boaplic123456789@gmail.com</a></p>
+    
+        <p>GitHub: <a href="https://github.com/randofficialmusic-coder" target="_blank">https://github.com/randofficialmusic-coder</a></p>
+
+        <h3>Send Me a Message</h3>
+        <form>
+          <p>
+            <label>Your Name:</label><br>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+          </p>
+          <p>
+            <label>Your Email:</label><br>
+            <input type="email" id="emailInput" placeholder="Enter your email">
+          </p>
+          <p>
+            <label>Message:</label><br>
+            <textarea id="messageInput" placeholder="Write your message here" rows="4"></textarea>
+          </p>
+          <button type="button" onclick="checkForm()">Send Message</button>
+          <p id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rand Dilman. All rights reserved.</p>
+    <p>
+      <a href="#about">About</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#contact">Contact</a>
+    </p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scrollBtn" onclick="scrollToTop()">&#8679; Top</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

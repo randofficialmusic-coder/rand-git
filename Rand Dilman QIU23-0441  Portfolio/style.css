@@ -1,0 +1,255 @@
+/* General styles for the whole page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;
+  color: #333333;
+}
+
+/* Header styles */
+header {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+header p {
+  font-size: 1em;
+}
+
+/* Navigation bar using flexbox */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1em;
+  padding: 5px 10px;
+  background-color: #3498db;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #1abc9c;
+}
+
+/* Main content area */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* Section styles */
+section {
+  background-color: white;
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+section h2 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
+
+/* About section */
+.about-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.about-box img {
+  border-radius: 50%;
+  border: 3px solid #3498db;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th {
+  background-color: #2c3e50;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+table td {
+  padding: 8px;
+  border-bottom: 1px solid #cccccc;
+}
+
+table tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Skills section using CSS Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.skill-card {
+  background-color: #3498db;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.skill-card:hover {
+  background-color: #2c3e50;
+}
+
+/* Projects section using CSS Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.project-card {
+  border: 1px solid #cccccc;
+  padding: 15px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.project-card h3 {
+  color: #3498db;
+  margin-top: 0;
+}
+
+.project-card:hover {
+  border-color: #3498db;
+  background-color: #eaf4fc;
+}
+
+/* Contact section */
+.contact-box a {
+  color: #3498db;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 95%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.contact-box button {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.contact-box button:hover {
+  background-color: #2c3e50;
+}
+
+#formMessage {
+  color: green;
+  font-weight: bold;
+}
+
+/* Footer styles */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer a {
+  color: #1abc9c;
+  text-decoration: none;
+}
+
+/* Scroll to top button */
+#scrollBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  font-size: 1.1em;
+  cursor: pointer;
+  border-radius: 5px;
+  display: none;
+}
+
+#scrollBtn:hover {
+  background-color: #3498db;
+}
+
+/* Media query for tablets */
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Media query for mobile phones */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  table {
+    font-size: 0.85em;
+  }
+}
